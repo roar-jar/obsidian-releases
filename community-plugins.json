@@ -35768,5 +35768,12 @@
     "author": "Real-Fruit-Snacks",
     "description": "Bookmark manager with four switchable layouts. Each bookmark is a Markdown file with YAML frontmatter — no proprietary database, no lock-in. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "real-fruit-snacks/Cove"
+  },
+  {
+    "id": "voice-summary-workflow",
+    "name": "Voice Workflow",
+    "author": "roar-jar",
+    "description": "Capture, transcribe, summarize, and archive voice meeting notes with local or cloud AI providers. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "roar-jar/obsidian-voice-workflow"
   }
 ]
